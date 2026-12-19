@@ -1,0 +1,2 @@
+check_name,total_review_rows,unique_review_ids,unique_order_ids
+order_reviews_cardinality,99224,98410,98673

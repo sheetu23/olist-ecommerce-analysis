@@ -1,0 +1,2 @@
+check_name,raw_rows,distinct_rows,exact_duplicate_rows
+geolocation_exact_duplicates,1000163,738332,261831

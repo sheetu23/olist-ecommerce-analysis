@@ -1,0 +1,2 @@
+check_name,delivered_before_purchase,delivered_before_carrier,carrier_before_approved,approved_before_purchase,delivered_status_null_date
+order_timestamp_anomalies,0,23,1359,0,8
