@@ -1,0 +1,6 @@
+view_name,row_count
+vw_fact_orders,99441
+vw_fact_order_items,112650
+vw_fact_payments,103883
+vw_dim_customers_rfm,94983
+vw_cohort_retention,189
