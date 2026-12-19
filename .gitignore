@@ -1,0 +1,30 @@
+# Raw and processed data files (do not commit large CSVs or local DBs)
+data/raw/*.csv
+data/raw/*.zip
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+data/processed/
+insights/query_outputs/vw_*.csv
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables & credentials
+.env
+*.cnf
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Power BI temp / cache files (keep .pbix if desired, or ignore backup files)
+*.pbix.bak
