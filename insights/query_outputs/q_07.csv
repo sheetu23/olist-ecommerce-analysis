@@ -1,0 +1,7 @@
+rfm_segment,customer_count,customer_share_pct,avg_recency_days,avg_frequency,avg_monetary,total_segment_revenue
+Champions,24047,25.32,116.5,1.07,268.04,6445644.08
+Cannot Lose (Dormant High-Spend),11450,12.05,458.2,1.05,273.1,3127049.73
+At Risk High-Value,11788,12.41,282.5,1.06,264.48,3117691.44
+Hibernating / Low-Engagement,24254,25.54,370.0,1.01,64.04,1553251.95
+Loyal / High-Value Recent,11654,12.27,116.3,1.02,84.04,979380.5
+Recent Low-Spend,11790,12.41,117.0,1.0,43.47,512509.33

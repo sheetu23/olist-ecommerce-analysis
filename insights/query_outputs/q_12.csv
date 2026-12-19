@@ -1,0 +1,5 @@
+payment_type,payment_count,tx_share_pct,total_payment_value,value_share_pct,avg_payment_value,avg_installments,max_installments,single_installment_tx,mid_installment_2_to_6_tx,high_installment_7_plus_tx
+credit_card,75901,74.0,12349453.71,78.47,162.7,3.51,24,25148,38704,12049
+boleto,19535,19.05,2826476.09,17.96,144.69,1.0,1,19535,0,0
+voucher,5613,5.47,349874.4,2.22,62.33,1.0,1,5613,0,0
+debit_card,1516,1.48,212417.75,1.35,140.12,1.0,1,1516,0,0
